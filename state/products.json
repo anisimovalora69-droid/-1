@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "timezone": "Europe/Moscow",
+    "publish_hours": [12, 19],
+    "max_posts_per_day": 2,
+    "threads_connected": false
+  },
+  "processed_message_ids": ["1a26fef7ce09d45c"],
+  "products": [
+    {
+      "id": "001-midea-dryer",
+      "title": "Складная сушилка для одежды Midea HBGD10M1",
+      "price": "13 500 ₽",
+      "status": "approved",
+      "gmail_thread_id": "1a26fee8f76b870f",
+      "source_message_id": "1a26fef7ce09d45c",
+      "approval_message_id": "1a2700e7731ef1e5",
+      "approved_at": "2026-12-13",
+      "threads_post_id": null,
+      "published_at": null,
+      "sold_at": null,
+      "notes": "Одобрено хозяйкой в чате с Claude. Письмо согласования было черновиком. Ждёт подключения Threads."
+    }
+  ]
+}
