@@ -1,0 +1,11 @@
+{
+  "name": "my-skills",
+  "owner": { "name": "anisimovalora69-droid" },
+  "plugins": [
+    {
+      "name": "discovery-interview",
+      "source": "./plugins/discovery-interview",
+      "description": "Deep interview process to transform vague ideas into detailed specs."
+    }
+  ]
+}

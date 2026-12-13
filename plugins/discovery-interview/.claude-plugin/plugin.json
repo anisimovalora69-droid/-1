@@ -1,0 +1,6 @@
+{
+  "name": "discovery-interview",
+  "version": "1.0.0",
+  "description": "Deep interview process to transform vague ideas into detailed specs. Skill from parcadei/Continuous-Claude-v3 (MIT).",
+  "license": "MIT"
+}
